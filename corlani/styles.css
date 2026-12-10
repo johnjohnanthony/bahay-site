@@ -340,3 +340,9 @@ h2{letter-spacing:-.005em;font-size:36px}
   .brandline{font-size:28px;margin-bottom:32px}
 }
 .nav{flex-wrap:wrap;row-gap:8px;align-items:center}
+
+/* Tables on legal pages (subprocessors list) */
+.doc .table-wrap{overflow-x:auto;margin:12px 0 20px}
+.doc table{width:100%;border-collapse:collapse;font-size:15px}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--border-2)}
+.doc th{font-weight:600;color:var(--text-2);background:var(--tint)}
